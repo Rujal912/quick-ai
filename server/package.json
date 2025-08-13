@@ -1,5 +1,5 @@
 {
-  "name": "server",
+  "name": "ai-saas-backend",
   "version": "1.0.0",
   "main": "server.js",
   "type": "module",
@@ -8,9 +8,9 @@
     "start": "node server.js"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "author": "Your Name",
+  "license": "MIT",
+  "description": "Backend API for AI-powered SaaS platform",
   "dependencies": {
     "@clerk/express": "^1.7.4",
     "@neondatabase/serverless": "^1.0.1",

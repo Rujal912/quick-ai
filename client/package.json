@@ -1,8 +1,11 @@
 {
-  "name": "client",
+  "name": "ai-saas-platform",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "A modern AI-powered SaaS platform built with React and Node.js",
+  "author": "Your Name",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
